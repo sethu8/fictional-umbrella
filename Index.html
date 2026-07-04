@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Case Files: Secret Cipher Decoder</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Vintage Cursive and Old Typewriter styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="scroll-wrapper">
+        <!-- Top Roll of the Scroll -->
+        <div class="scroll-roller top-roller"></div>
+        
+        <!-- Main Parchment Body -->
+        <div class="scroll-body">
+            <h1 class="detective-heading">Top Secret Case File</h1>
+            <p class="stamp-subtext">CONFIDENTIAL</p>
+            
+            <p class="instructions">
+                A modern cipher intercepted. The key is structural: the length of the first word dictates how many steps backward the alphabet must spin. 
+            </p>
+            
+            <div class="input-area">
+                <label for="cipherInput">Intercepted Secret Code:</label>
+                <input type="text" id="cipherInput" placeholder="e.g., YWZXY DTZW" autocomplete="off">
+            </div>
+            
+            <button id="decodeButton" onclick="processCipher()">Decrypt Evidence</button>
+            
+            <div class="output-area">
+                <h2>Decoded Evidence:</h2>
+                <div id="decodedOutput" class="cursive-output">...</div>
+            </div>
+        </div>
+        
+        <!-- Bottom Roll of the Scroll -->
+        <div class="scroll-roller bottom-roller"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
