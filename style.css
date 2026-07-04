@@ -1,0 +1,153 @@
+/* Reset basic elements */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #16100c;
+    background-image: radial-gradient(circle, #2d1f16 0%, #0d0906 100%);
+    font-family: 'Special Elite', monospace; /* Typewriter font for administrative text */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Scroll Container Structure */
+.scroll-wrapper {
+    width: 100%;
+    max-width: 650px;
+    filter: drop-shadow(0px 15px 25px rgba(0, 0, 0, 0.8));
+}
+
+/* Rolled paper ends effect */
+.scroll-roller {
+    height: 25px;
+    background: linear-gradient(to bottom, #705233, #d9b48f, #705233);
+    border-radius: 4px;
+    border: 1px solid #4a341f;
+}
+
+/* Parchment Main Body */
+.scroll-body {
+    background-color: #ebd2b0;
+    background-image: radial-gradient(circle at 50% 50%, #f4e4cd 0%, #dfc39a 100%);
+    padding: 50px 60px;
+    border-left: 12px solid #c9a679;
+    border-right: 12px solid #c9a679;
+    box-shadow: inset 0 0 40px rgba(74, 52, 31, 0.4);
+    text-align: center;
+    color: #2b1a0d;
+    position: relative;
+}
+
+/* Vintage and Detective Theme Details */
+.detective-heading {
+    font-family: 'Special Elite', monospace;
+    font-size: 2rem;
+    color: #3a2212;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.stamp-subtext {
+    display: inline-block;
+    color: #8a1c14;
+    border: 3px solid #8a1c14;
+    padding: 3px 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transform: rotate(-5deg);
+    margin: 10px 0 25px 0;
+    opacity: 0.85;
+    letter-spacing: 3px;
+}
+
+.instructions {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #4a3728;
+    margin-bottom: 35px;
+    font-style: italic;
+    border-bottom: 1px dashed #b5946c;
+    padding-bottom: 20px;
+}
+
+/* Interactive Elements */
+.input-area {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.input-area label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #3a2212;
+    font-weight: bold;
+}
+
+#cipherInput {
+    width: 100%;
+    padding: 12px 15px;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.2rem;
+    background: rgba(255, 255, 255, 0.4);
+    border: 2px solid #8c6b45;
+    border-radius: 2px;
+    color: #1f1107;
+    outline: none;
+    transition: background 0.3s;
+}
+
+#cipherInput:focus {
+    background: rgba(255, 255, 255, 0.7);
+    border-color: #3a2212;
+}
+
+/* Button */
+#decodeButton {
+    background-color: #3a2212;
+    color: #f4e4cd;
+    padding: 12px 35px;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+#decodeButton:hover {
+    background-color: #54321a;
+}
+
+#decodeButton:active {
+    transform: scale(0.97);
+}
+
+/* Results Custom Vintage Cursive Typography */
+.output-area {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 3px double #8c6b45;
+}
+
+.output-area h2 {
+    font-size: 1rem;
+    color: #5c4028;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.cursive-output {
+    font-family: 'Pinyon Script', cursive;
+    font-size: 3.5rem;
+    color: #0f0601;
+    line-height: 1.1;
+    word-wrap: break-word;
+    min-height: 70px;
+}
